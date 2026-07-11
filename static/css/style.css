@@ -1,0 +1,163 @@
+/* Custom CSS for Plant Disease Detection Website */
+
+:root {
+    --primary-green: #28a745;
+    --secondary-green: #20c997;
+    --dark-green: #1e7e34;
+    --light-bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #e8f5e8 0%, #f0f8f0 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.drop-zone {
+    border: 2px dashed #28a745;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.drop-zone:hover {
+    border-color: #20c997;
+    background-color: #e9f7ef;
+}
+
+.drop-zone.dragover {
+    border-color: #20c997;
+    background-color: #d4edda;
+    transform: scale(1.02);
+}
+
+.upload-section .card {
+    border-radius: 15px;
+}
+
+.feature-item {
+    font-size: 1.1rem;
+}
+
+.results-section {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.confidence-bar {
+    height: 8px;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.confidence-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #dc3545 0%, #ffc107 50%, #28a745 100%);
+    transition: width 0.5s ease;
+}
+
+.disease-card {
+    transition: transform 0.2s ease;
+}
+
+.disease-card:hover {
+    transform: translateY(-2px);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background-color: var(--dark-green);
+    border-color: var(--dark-green);
+}
+
+.text-success {
+    color: var(--primary-green) !important;
+}
+
+.bg-success {
+    background-color: var(--primary-green) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: auto;
+        padding: 2rem 0;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* Loading spinner customization */
+.spinner-border-lg {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Alert customizations */
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.landing-hero {
+    background-attachment: fixed;
+}
+
+.learnmore-btn-custom {
+    color: white !important;
+    background-color: #6c757d; /* Bootstrap's gray 500 */
+    border-color: #6c757d;
+    transition: background-color 0.3s ease;
+}
+
+.learnmore-btn-custom:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+    color: white !important;
+    text-decoration: none;
+}
+
+

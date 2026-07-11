@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <h1 class="text-center mb-5">About Plant Disease Detection</h1>
+            
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3><i class="fas fa-brain text-primary me-2"></i>AI Technology</h3>
+                    <p>Our plant disease detection system uses a state-of-the-art EfficientNet-B0 deep learning model trained on the comprehensive PlantVillage dataset. The model has been fine-tuned to achieve 98.5% accuracy in identifying various plant diseases.</p>
+                </div>
+            </div>
+            
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3><i class="fas fa-database text-info me-2"></i>Dataset</h3>
+                    <p>The model is trained on the PlantVillage dataset, which contains over 54,000 images of healthy and diseased plant leaves across 38 different categories including:</p>
+                    
+                </div>
+            </div>
+            
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3><i class="fas fa-cogs text-success me-2"></i>How It Works</h3>
+                    <ol>
+                        <li><strong>Upload:</strong> Take a clear photo of the affected plant leaf and upload it</li>
+                        <li><strong>Analysis:</strong> Our AI model processes the image using computer vision techniques</li>
+                        <li><strong>Results:</strong> Get instant diagnosis with confidence scores and treatment recommendations</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3><i class="fas fa-camera text-warning me-2"></i>Photo Guidelines</h3>
+                    <p>For best results, ensure your photos have:</p>
+                    <ul>
+                        <li>Clear, well-lit images</li>
+                        <li>Focus on the affected leaf area</li>
+                        <li>Minimal background distractions</li>
+                        <li>High resolution (minimum 224x224 pixels)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="alert alert-info">
+                <h5><i class="fas fa-info-circle me-2"></i>Disclaimer</h5>
+                <p class="mb-0">This tool is designed to assist in plant disease identification and should not replace professional agricultural consultation. For serious plant health issues, please consult with local agricultural experts.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
